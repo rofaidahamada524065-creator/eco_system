@@ -1,7 +1,9 @@
-import 'package:eco_system/Provider/product_provider.dart';
-import 'package:eco_system/Widget/product_custom.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:quize2/Models/cart_model.dart';
+import 'package:quize2/Provider/product_provider.dart';
+import 'package:quize2/Screens/cart.dart';
+import 'package:quize2/Widget/product_custom.dart';
 
 class HomePage extends StatelessWidget {
   const new({super.key});
@@ -11,7 +13,16 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         actions: [
-          Icon(Icons.add_shopping_cart, color: Colors.white, size: 30),
+          IconButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => MyWidget()),
+              );
+            },
+            icon: Icon(Icons.add_shopping_cart),
+            color: Colors.white,
+          ),
           SizedBox(width: 20),
         ],
         centerTitle: true,

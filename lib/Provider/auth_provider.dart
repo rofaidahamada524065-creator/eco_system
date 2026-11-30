@@ -1,6 +1,6 @@
-import 'package:eco_system/Models/auth_model.dart';
-import 'package:eco_system/Services/auth_services.dart';
 import 'package:flutter/material.dart';
+import 'package:quize2/Models/auth_model.dart';
+import 'package:quize2/Services/auth_services.dart';
 
 class AuthProvider extends ChangeNotifier {
   AuthModel? authModel;

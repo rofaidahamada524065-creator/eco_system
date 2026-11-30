@@ -1,6 +1,6 @@
-import 'package:eco_system/Models/product_model.dart';
-import 'package:eco_system/Services/product_services.dart';
 import 'package:flutter/widgets.dart';
+import 'package:quize2/Models/product_model.dart';
+import 'package:quize2/Services/product_services.dart';
 
 class ProductProvider extends ChangeNotifier {
   ProductModel? productModel;

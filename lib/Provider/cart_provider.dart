@@ -1,6 +1,6 @@
-import 'package:eco_system/Models/cart_model.dart';
-import 'package:eco_system/Services/cart_services.dart';
 import 'package:flutter/material.dart';
+import 'package:quize2/Models/cart_model.dart';
+import 'package:quize2/Services/cart_services.dart';
 
 class CartProvider extends ChangeNotifier {
   CartModel? cartModel;

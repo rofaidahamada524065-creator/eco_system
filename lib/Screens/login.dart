@@ -1,9 +1,8 @@
-import 'package:eco_system/Provider/auth_provider.dart';
-import 'package:eco_system/Screens/home_page.dart';
-import 'package:eco_system/Screens/login.dart';
-import 'package:eco_system/Widget/auth_custom.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:quize2/Provider/auth_provider.dart';
+import 'package:quize2/Screens/home_page.dart';
+import 'package:quize2/Widget/auth_custom.dart';
 
 class Login extends StatelessWidget {
   new({super.key});

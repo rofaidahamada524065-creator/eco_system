@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:eco_system/Models/auth_model.dart';
+
+import 'package:quize2/Models/auth_model.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AuthServices {

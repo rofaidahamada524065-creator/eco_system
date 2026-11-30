@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:eco_system/Models/cart_model.dart';
+import 'package:quize2/Models/cart_model.dart';
+
 import 'package:shared_preferences/shared_preferences.dart';
 
 class CartServices {

@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:eco_system/Models/product_model.dart';
+import 'package:quize2/Models/product_model.dart';
 
 class ProductServices {
   static Dio dio = Dio();

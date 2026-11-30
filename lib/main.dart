@@ -1,9 +1,10 @@
-import 'package:eco_system/Provider/auth_provider.dart';
-import 'package:eco_system/Provider/product_provider.dart';
-import 'package:eco_system/Screens/signup.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
+import 'package:quize2/Provider/auth_provider.dart';
+import 'package:quize2/Provider/cart_provider.dart';
+import 'package:quize2/Provider/product_provider.dart';
+import 'package:quize2/Screens/signup.dart';
 
 void main() {
   runApp(const MyApp());
@@ -19,6 +20,7 @@ class MyApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (context) => AuthProvider()),
         ChangeNotifierProvider(create: (context) => ProductProvider()),
+        ChangeNotifierProvider(create: (context) => CartProvider()),
       ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
